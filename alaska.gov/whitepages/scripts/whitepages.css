@@ -1,0 +1,151 @@
+﻿/*wrapper envelops the header, content, and footer stuff and keeps it all together*/
+#wrapper
+{
+	text-align: left;
+	background-color: #FFFFFF;
+	min-width: 780px;
+	width: 98%;
+	margin: 0px;
+	margin-left: auto;
+	margin-right: auto;
+	padding: 0px;
+	position: relative;
+}
+
+#header.whitepage_level
+{
+	height: 24px;
+	background-image: url('https://alaska.gov/whitepages/images/search_header.gif');
+}
+#wpfooter
+{
+	clear: both;
+	padding: 0px;
+	margin-top: 5px;
+	background-color: #FFFFFF;
+	color: #666666;
+	font: normal 0.625em Arial, Helvetica, Tahoma, sans-serif;
+	text-align: center;
+	height: auto;
+}
+#wpfooter p
+{
+	text-decoration: none;
+	padding-top: 0px;
+}
+
+#wpfooter ul, #wpfooter li
+{
+	display: inline;
+	margin: 0px;
+	padding: 0px;
+	list-style-image: none;
+}
+
+#wpfooter li
+{
+	padding: 0px 10px 0px 0px;
+}
+
+#wpfooter a:link, #wpfooter a:visited, #wpfooter a:hover, #wpfooter a:active
+{
+	color: #666666;
+	text-decoration: none;
+}
+
+#wpfooter a:hover
+{
+	color: #333399;
+	text-decoration: underline;
+}
+#searchresult
+{
+	padding-right: 1%;
+	color: #666666;
+    font: 0.8em Arial,Tahoma,Verdana,sans-serif;
+    text-decoration: none;
+}
+/****************************************************************************************************/
+#instructions
+{
+	font: Arial, Helvetica, Tahoma, sans-serif;
+	text-align: left;
+	font-size: 22px;
+}
+
+.form
+{
+	background: #FFFFFF;
+	color: #666666;
+	font-size: 11px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+table
+{
+	margin: 0px;
+	padding: 0px;
+	background-color: #f5f5f5;
+    width: 100%;
+}
+.input
+{
+	border-color: #CCCCCC;
+	border-style: inset !important;
+	border-width: 1px;
+}
+.button
+{
+	border-width: 1px;
+	border-style: outset;
+	border-color: #CCCCCC;
+	margin-left: 5px;
+	margin-right: 5px;
+	margin-top: 2px;
+	margin-bottom: 2px;
+	padding-left: 5px;
+	padding-right: 5px;
+	padding-top: 2px;
+	padding-bottom: 2px;
+}
+dl
+{
+	text-align: left;
+	margin: 20px;
+}
+dt
+{
+	margin-bottom: 2px;
+}
+dd
+{
+	position: relative;
+	left: 25px;
+	margin-bottom: 15px;
+}
+
+.introbar
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	background-color: #003399;
+	left: 0px;
+	clip: rect(   );
+	font-weight: bold;
+	color: #FFFFFF;
+	position: relative;
+}
+img
+{
+	border: 0;
+}
+
+directoryinfo
+{
+	background: none repeat scroll 0 0 #F0EBDB;
+	color: #293042;
+	font-size: 0.7em;
+	font-weight: bold;
+	margin: 0;
+	padding: 2px 0 2px 15px;
+	width: 925px;
+}
